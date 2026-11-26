@@ -5,20 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flávio Baptista – Gestão de TI, infraestrutura e projetos</title>
 <meta name="description" content="Portfólio de Flávio Baptista: 28 anos em tecnologia da informação, com foco em gestão de TI, infraestrutura, integração de sistemas e projetos.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Flávio Baptista – Gestão de TI, infraestrutura e projetos">
+<meta property="og:description" content="28 anos em tecnologia da informação: liderança técnica, infraestrutura, integração de sistemas e projetos.">
+<meta property="og:url" content="https://flaviohjs.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#eef2f1; --surface:#e2eae8; --ink:#10202e; --muted:#47596a; --line:#c3d0cf;
-  --accent:#0f6e7a; --accent-ink:#ffffff; --brass:#a77a1f;
-  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --bg:#ffffff; --surface:#f1f1f1; --ink:#111111; --muted:#595959; --line:#d9d9d9;
+  --accent:#111111; --accent-ink:#ffffff; --brass:#6b6b6b;
+  --serif:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#0d1a24; --surface:#14283a; --ink:#e6eeee; --muted:#9fb2bf; --line:#27415a;
-    --accent:#58c1ce; --accent-ink:#0d1a24; --brass:#d8ad55;
+    --bg:#111111; --surface:#1c1c1c; --ink:#f2f2f2; --muted:#a6a6a6; --line:#333333;
+    --accent:#f2f2f2; --accent-ink:#111111; --brass:#bdbdbd;
   }
 }
 *{box-sizing:border-box}
@@ -33,11 +38,11 @@ header.top .wrap{display:flex;justify-content:space-between;align-items:center;g
 header.top strong{font-family:var(--serif);font-size:1.15rem}
 nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
 nav a:hover{color:var(--accent)}
-.hero{padding:5rem 0 4rem}
-.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.6rem,7vw,4.75rem);line-height:1.03;letter-spacing:-.02em;margin:0 0 1.25rem;max-width:14ch}
+.hero{padding:6rem 0 4.5rem}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,10vw,7rem);line-height:.98;letter-spacing:-.04em;margin:0 0 1.5rem}
 .hero .role{font-size:clamp(1.15rem,2.4vw,1.45rem);color:var(--muted);max-width:40rem;margin:0 0 2rem}
 .btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:2px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
 .btn.primary{background:var(--accent);color:var(--accent-ink)}
 .btn.ghost{color:var(--accent)}
 .btn:hover{filter:brightness(1.1)}
@@ -46,16 +51,16 @@ nav a:hover{color:var(--accent)}
 .career{margin-top:4rem}
 .career .track{display:flex;height:2.75rem;border-radius:3px;overflow:hidden;background:var(--surface)}
 .career .seg{display:flex;align-items:center;padding:0 .9rem;font-size:.85rem;font-weight:600;white-space:nowrap;overflow:hidden}
-.career .s1{flex:13.5;background:var(--surface);color:var(--muted);border-right:3px solid var(--bg)}
+.career .s1{flex:13.5;background:var(--line);color:var(--muted);border-right:3px solid var(--bg)}
 .career .s2{flex:16.4;background:var(--accent);color:var(--accent-ink)}
 .career .ticks{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:.5rem}
 
 section{padding:4rem 0;border-top:1px solid var(--line)}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.7rem,3.4vw,2.3rem);letter-spacing:-.01em;margin:0 0 1.75rem;line-height:1.15}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.025em;margin:0 0 1.75rem;line-height:1.15}
 .grid{display:grid;grid-template-columns:1fr 2fr;gap:2.5rem}
 @media (max-width:760px){.grid{grid-template-columns:1fr;gap:.5rem}.hero{padding:3rem 0}nav a{margin:0 1rem 0 0}}
 p{margin:0 0 1rem;max-width:42rem}
-.about p{font-family:var(--serif);font-size:1.2rem;line-height:1.7}
+.about p{font-size:1.25rem;line-height:1.6}
 
 .job h3,.proj h3{font-family:var(--serif);font-size:1.3rem;margin:0 0 .15rem;line-height:1.3}
 .meta{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
@@ -84,6 +89,24 @@ dd{margin:0;color:var(--muted)}
 .contact h2{margin-bottom:1rem}
 .contact .links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
 footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
+
+html{scroll-padding-top:4.5rem}
+header.top{position:sticky;top:0;z-index:10;background:var(--bg)}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 0}
+nav a.on{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
+.theme{margin-left:1.25rem;background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:.3rem .7rem;font:500 .85rem var(--sans);cursor:pointer}
+.theme:hover{border-color:var(--accent)}
+.status{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 1.5rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:99px;font-size:.9rem;color:var(--muted)}
+.status::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--ink)}
+.areas{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 2.5rem}
+.areas li{max-width:none;margin:0;padding-top:1rem;border-top:2px solid var(--accent)}
+.areas h3{font-family:var(--serif);font-size:1.2rem;margin:0 0 .4rem;line-height:1.3}
+.areas p{color:var(--muted);margin:0;font-size:1rem}
+@media (max-width:760px){.areas{grid-template-columns:1fr}.theme{margin-left:0}}
+.proj p.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0}
+.tags span{padding:.15rem .65rem;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--muted)}
+:root[data-theme="dark"]{--bg:#111111;--surface:#1c1c1c;--ink:#f2f2f2;--muted:#a6a6a6;--line:#333333;--accent:#f2f2f2;--accent-ink:#111111;--brass:#bdbdbd}
+@media print{header.top,.btns,.contact .links{display:none}body{background:#fff;color:#000}section{padding:1.5rem 0}.career{display:none}}
 </style>
 </head>
 <body>
@@ -93,10 +116,12 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
     <strong>Flávio Baptista</strong>
     <nav aria-label="Seções">
       <a href="#sobre">Sobre</a>
+      <a href="#areas">Áreas</a>
       <a href="#experiencia">Experiência</a>
       <a href="#projetos">Projetos</a>
       <a href="#competencias">Competências</a>
       <a href="#contato">Contato</a>
+      <button class="theme" type="button" aria-label="Alternar tema claro ou escuro">Tema escuro</button>
     </nav>
   </div>
 </header>
@@ -104,11 +129,13 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
 <main>
 <div class="wrap">
   <div class="hero">
+    <p class="status">Disponível para posições de liderança em TI</p>
     <h1>Flávio Baptista</h1>
     <p class="role">Supervisor e gestor de tecnologia da informação. Engenharia de software, infraestrutura, projetos e integração de sistemas, no Rio de Janeiro.</p>
     <div class="btns">
       <a class="btn primary" href="#contato">Entrar em contato</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/fl%C3%A1viobaptista" target="_blank" rel="noopener">Ver LinkedIn</a>
+      <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
     </div>
 
     <div class="career" role="img" aria-label="Linha do tempo: de 1997 a 2010 na Micro Ilha, e de 2010 até hoje no Clube Naval">
@@ -129,6 +156,18 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
       <p>Sou graduado em Engenharia de Software e pós-graduado em Gestão Estratégica de TI. Meu foco é manter a operação funcionando, usar bem os recursos e alinhar a tecnologia ao que o negócio precisa.</p>
       <p>Busco posições de liderança como Supervisor, Coordenador ou Gestor de TI.</p>
     </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap grid">
+    <h2>Áreas de atuação</h2>
+    <ul class="areas">
+      <li><h3>Liderança e gestão de equipes</h3><p>Distribuição e priorização de demandas, acompanhamento de fornecedores e atendimento à alta gestão.</p></li>
+      <li><h3>Infraestrutura e redes</h3><p>Servidores, virtualização, monitoramento e redes corporativas com redundância e alta disponibilidade.</p></li>
+      <li><h3>Sistemas e ERP</h3><p>Administração e integração do MXM Manager, TOTVS RM Labore e TOTVS Food Service.</p></li>
+      <li><h3>Governança, cloud e FinOps</h3><p>ITIL, COBIT, LGPD, AWS e otimização de custos e recursos.</p></li>
+    </ul>
   </div>
 </section>
 
@@ -170,18 +209,22 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
       <li class="proj">
         <h3>Implantação e migração para o TOTVS Protheus</h3>
         <p>Participação na implantação e na migração de dados, com várias áreas envolvidas: reuniões técnicas, levantamento de necessidades e validação dos processos.</p>
+        <p class="tags"><span>ERP</span><span>Migração de dados</span><span>TOTVS Protheus</span></p>
       </li>
       <li class="proj">
         <h3>Reestruturação da rede com foco em custo e gestão</h3>
         <p>Redesenho da rede corporativa para ganhar desempenho, segurança e facilidade de manutenção, com redundância, cabeamento estruturado Cat6, agregação de links e rotas redundantes.</p>
+        <p class="tags"><span>Redes</span><span>Cat6</span><span>Redundância</span><span>Redução de custos</span></p>
       </li>
       <li class="proj">
         <h3>Integração entre ERP e gestão financeira dos restaurantes</h3>
         <p>Coordenação da integração entre o ERP MXM e o TOTVS Food Service, com automação de dados e articulação entre TI, contabilidade, financeiro e equipes internas e terceirizadas.</p>
+        <p class="tags"><span>MXM</span><span>TOTVS Food Service</span><span>Automação</span></p>
       </li>
       <li class="proj">
         <h3>Conectividade entre filiais</h3>
         <p>Estruturação de uma rede mais estável e escalável, com roteamento e interligação entre unidades, para sustentar sistemas críticos e dar mais eficiência à operação.</p>
+        <p class="tags"><span>Redes</span><span>Roteamento</span><span>Sistemas críticos</span></p>
       </li>
     </ul>
   </div>
@@ -236,6 +279,7 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
     <div class="links">
       <a class="btn primary" href="mailto:flaviohjs@gmail.com">Enviar e-mail</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/fl%C3%A1viobaptista" target="_blank" rel="noopener">Abrir LinkedIn</a>
+      <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
     </div>
   </div>
 </section>
@@ -245,5 +289,20 @@ footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
   <div class="wrap">© 2026 Flávio Baptista. Faixa preta 1º Dan em Tae Kwon Do.</div>
 </footer>
 
+<script>
+(function(){
+  var r=document.documentElement,b=document.querySelector('.theme');
+  function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+  function label(){b.textContent=cur()==='dark'?'Tema claro':'Tema escuro'}
+  try{var s=localStorage.getItem('tema');if(s)r.dataset.theme=s}catch(e){}
+  label();
+  b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}label()});
+  var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+    links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)});
+  }
+})();
+</script>
 </body>
 </html>
