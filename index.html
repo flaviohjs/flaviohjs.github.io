@@ -13,103 +13,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#ffffff; --surface:#f1f1f1; --ink:#111111; --muted:#595959; --line:#d9d9d9;
-  --accent:#111111; --accent-ink:#ffffff; --brass:#6b6b6b;
-  --serif:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#111111; --surface:#1c1c1c; --ink:#f2f2f2; --muted:#a6a6a6; --line:#333333;
-    --accent:#f2f2f2; --accent-ink:#111111; --brass:#bdbdbd;
-  }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:2px}
-.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
-header.top{padding:1.25rem 0;border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
-header.top strong{font-family:var(--serif);font-size:1.15rem}
-nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
-nav a:hover{color:var(--accent)}
-.hero{padding:6rem 0 4.5rem}
-.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(3rem,10vw,7rem);line-height:.98;letter-spacing:-.04em;margin:0 0 1.5rem}
-.hero .role{font-size:clamp(1.15rem,2.4vw,1.45rem);color:var(--muted);max-width:40rem;margin:0 0 2rem}
-.btns{display:flex;gap:.75rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:2px;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
-.btn.primary{background:var(--accent);color:var(--accent-ink)}
-.btn.ghost{color:var(--accent)}
-.btn:hover{filter:brightness(1.1)}
-
-/* linha do tempo da carreira: o elemento de destaque */
-.career{margin-top:4rem}
-.career .track{display:flex;height:2.75rem;border-radius:3px;overflow:hidden;background:var(--surface)}
-.career .seg{display:flex;align-items:center;padding:0 .9rem;font-size:.85rem;font-weight:600;white-space:nowrap;overflow:hidden}
-.career .s1{flex:13.5;background:var(--line);color:var(--muted);border-right:3px solid var(--bg)}
-.career .s2{flex:16.4;background:var(--accent);color:var(--accent-ink)}
-.career .ticks{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);margin-top:.5rem}
-
-section{padding:4rem 0;border-top:1px solid var(--line)}
-h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.025em;margin:0 0 1.75rem;line-height:1.15}
-.grid{display:grid;grid-template-columns:1fr 2fr;gap:2.5rem}
-@media (max-width:760px){.grid{grid-template-columns:1fr;gap:.5rem}.hero{padding:3rem 0}nav a{margin:0 1rem 0 0}}
-p{margin:0 0 1rem;max-width:42rem}
-.about p{font-size:1.25rem;line-height:1.6}
-
-.job h3,.proj h3{font-family:var(--serif);font-size:1.3rem;margin:0 0 .15rem;line-height:1.3}
-.meta{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
-.job+.job{margin-top:2.5rem}
-ul{padding-left:1.2rem;margin:0}
-li{margin:0 0 .45rem;max-width:42rem}
-li::marker{color:var(--accent)}
-
-.projects{list-style:none;padding:0}
-.proj{padding:1.6rem 0;border-top:1px solid var(--line)}
-.proj:first-child{border-top:0;padding-top:0}
-.proj p{margin:.4rem 0 0}
-
-dl{margin:0}
-dl div{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding:1.1rem 0;border-top:1px solid var(--line)}
-dl div:first-child{border-top:0;padding-top:0}
-dt{font-weight:600}
-dd{margin:0;color:var(--muted)}
-@media (max-width:760px){dl div{grid-template-columns:1fr;gap:.2rem}}
-
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
-@media (max-width:760px){.cols{grid-template-columns:1fr;gap:2rem}}
-.cols h3{font-family:var(--serif);font-size:1.25rem;margin:0 0 1rem}
-
-.contact{background:var(--surface);border-top:0}
-.contact h2{margin-bottom:1rem}
-.contact .links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
-footer{padding:1.75rem 0;color:var(--muted);font-size:.9rem}
-
-html{scroll-padding-top:4.5rem}
-header.top{position:sticky;top:0;z-index:10;background:var(--bg)}
-nav{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem 0}
-nav a.on{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
-.theme{margin-left:1.25rem;background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:.3rem .7rem;font:500 .85rem var(--sans);cursor:pointer}
-.theme:hover{border-color:var(--accent)}
-.status{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 1.5rem;padding:.35rem .9rem;border:1px solid var(--line);border-radius:99px;font-size:.9rem;color:var(--muted)}
-.status::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--ink)}
-.areas{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:2rem 2.5rem}
-.areas li{max-width:none;margin:0;padding-top:1rem;border-top:2px solid var(--accent)}
-.areas h3{font-family:var(--serif);font-size:1.2rem;margin:0 0 .4rem;line-height:1.3}
-.areas p{color:var(--muted);margin:0;font-size:1rem}
-@media (max-width:760px){.areas{grid-template-columns:1fr}.theme{margin-left:0}}
-.proj p.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0}
-.tags span{padding:.15rem .65rem;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--muted)}
-:root[data-theme="dark"]{--bg:#111111;--surface:#1c1c1c;--ink:#f2f2f2;--muted:#a6a6a6;--line:#333333;--accent:#f2f2f2;--accent-ink:#111111;--brass:#bdbdbd}
-@media print{header.top,.btns,.contact .links{display:none}body{background:#fff;color:#000}section{padding:1.5rem 0}.career{display:none}}
-</style>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 
 <header class="top">
   <div class="wrap">
@@ -129,16 +37,15 @@ nav a.on{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
 <main>
 <div class="wrap">
   <div class="hero">
-    <p class="status">Disponível para posições de liderança em TI</p>
-    <h1>Flávio Baptista</h1>
-    <p class="role">Supervisor e gestor de tecnologia da informação. Engenharia de software, infraestrutura, projetos e integração de sistemas, no Rio de Janeiro.</p>
-    <div class="btns">
+    <p class="status rise" style="--d:0">Disponível para posições de liderança em TI</p>
+    <h1 class="rise" style="--d:1">Flávio Baptista</h1>
+    <p class="role rise" style="--d:2">Supervisor e gestor de tecnologia da informação. Engenharia de software, infraestrutura, projetos e integração de sistemas, no Rio de Janeiro.</p>
+    <div class="btns rise" style="--d:3">
       <a class="btn primary" href="#contato">Entrar em contato</a>
       <a class="btn ghost" href="https://www.linkedin.com/in/fl%C3%A1viobaptista" target="_blank" rel="noopener">Ver LinkedIn</a>
       <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
     </div>
-
-    <div class="career" role="img" aria-label="Linha do tempo: de 1997 a 2010 na Micro Ilha, e de 2010 até hoje no Clube Naval">
+    <div class="career rise" style="--d:4" role="img" aria-label="Linha do tempo: de 1997 a 2010 na Micro Ilha, e de 2010 até hoje no Clube Naval">
       <div class="track">
         <div class="seg s1">Micro Ilha</div>
         <div class="seg s2">Clube Naval</div>
@@ -162,112 +69,39 @@ nav a.on{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
 <section id="areas">
   <div class="wrap grid">
     <h2>Áreas de atuação</h2>
-    <ul class="areas">
-      <li><h3>Liderança e gestão de equipes</h3><p>Distribuição e priorização de demandas, acompanhamento de fornecedores e atendimento à alta gestão.</p></li>
-      <li><h3>Infraestrutura e redes</h3><p>Servidores, virtualização, monitoramento e redes corporativas com redundância e alta disponibilidade.</p></li>
-      <li><h3>Sistemas e ERP</h3><p>Administração e integração do MXM Manager, TOTVS RM Labore e TOTVS Food Service.</p></li>
-      <li><h3>Governança, cloud e FinOps</h3><p>ITIL, COBIT, LGPD, AWS e otimização de custos e recursos.</p></li>
-    </ul>
+    <ul class="areas" id="areas-list"></ul>
   </div>
 </section>
 
 <section id="experiencia">
   <div class="wrap grid">
     <h2>Experiência</h2>
-    <div>
-      <article class="job">
-        <h3>Clube Naval</h3>
-        <p class="meta">Analista de TI Sênior, com atuação em supervisão técnica. Julho de 2010 até hoje.</p>
-        <ul>
-          <li>Lidero e oriento a equipe de suporte técnico, distribuindo e priorizando as demandas.</li>
-          <li>Coordeno projetos de infraestrutura, sistemas e integração de soluções.</li>
-          <li>Atendo usuários estratégicos e a alta gestão.</li>
-          <li>Administro redes, servidores, virtualização, monitoramento e serviços de TI.</li>
-          <li>Acompanho fornecedores e serviços terceirizados.</li>
-          <li>Administro e integro sistemas ERP: MXM Manager, TOTVS RM Labore e TOTVS Food Service.</li>
-          <li>Participo de iniciativas de modernização, otimização de recursos, continuidade operacional e redução de custos.</li>
-        </ul>
-      </article>
-      <article class="job">
-        <h3>Micro Ilha Comércio e Manutenção</h3>
-        <p class="meta">Analista de TI. Janeiro de 1997 a julho de 2010.</p>
-        <ul>
-          <li>Manutenção preventiva e corretiva de infraestrutura e equipamentos de TI.</li>
-          <li>Atendimento técnico a usuários e suporte a ambientes corporativos.</li>
-          <li>Implantação e acompanhamento de processos de atendimento e níveis de serviço.</li>
-          <li>Desenvolvimento de soluções web com HTML, CSS, JavaScript e PHP.</li>
-        </ul>
-      </article>
-    </div>
+    <div id="exp-list"></div>
   </div>
 </section>
 
 <section id="projetos">
   <div class="wrap grid">
     <h2>Projetos</h2>
-    <ul class="projects">
-      <li class="proj">
-        <h3>Implantação e migração para o TOTVS Protheus</h3>
-        <p>Participação na implantação e na migração de dados, com várias áreas envolvidas: reuniões técnicas, levantamento de necessidades e validação dos processos.</p>
-        <p class="tags"><span>ERP</span><span>Migração de dados</span><span>TOTVS Protheus</span></p>
-      </li>
-      <li class="proj">
-        <h3>Reestruturação da rede com foco em custo e gestão</h3>
-        <p>Redesenho da rede corporativa para ganhar desempenho, segurança e facilidade de manutenção, com redundância, cabeamento estruturado Cat6, agregação de links e rotas redundantes.</p>
-        <p class="tags"><span>Redes</span><span>Cat6</span><span>Redundância</span><span>Redução de custos</span></p>
-      </li>
-      <li class="proj">
-        <h3>Integração entre ERP e gestão financeira dos restaurantes</h3>
-        <p>Coordenação da integração entre o ERP MXM e o TOTVS Food Service, com automação de dados e articulação entre TI, contabilidade, financeiro e equipes internas e terceirizadas.</p>
-        <p class="tags"><span>MXM</span><span>TOTVS Food Service</span><span>Automação</span></p>
-      </li>
-      <li class="proj">
-        <h3>Conectividade entre filiais</h3>
-        <p>Estruturação de uma rede mais estável e escalável, com roteamento e interligação entre unidades, para sustentar sistemas críticos e dar mais eficiência à operação.</p>
-        <p class="tags"><span>Redes</span><span>Roteamento</span><span>Sistemas críticos</span></p>
-      </li>
-    </ul>
+    <div>
+      <div class="filters" id="filtros" role="group" aria-label="Filtrar projetos por tema"></div>
+      <ul class="projects" id="proj-list"></ul>
+    </div>
   </div>
 </section>
 
 <section id="competencias">
   <div class="wrap grid">
     <h2>Competências</h2>
-    <dl>
-      <div><dt>Gestão e governança</dt><dd>Gestão de projetos, PMBOK/PMI, COBIT, ITIL, Scrum, LGPD e gestão de stakeholders.</dd></div>
-      <div><dt>Infraestrutura</dt><dd>Redes, data center, VMware, Proxmox, Windows Server, GPO, alta disponibilidade, Grafana e GLPI.</dd></div>
-      <div><dt>Sistemas e ERP</dt><dd>MXM Manager, TOTVS RM Labore, TOTVS Food Service, integração de sistemas e automação de processos.</dd></div>
-      <div><dt>Cloud e FinOps</dt><dd>AWS Cloud, gestão de custos e otimização de recursos.</dd></div>
-      <div><dt>Desenvolvimento</dt><dd>HTML, CSS, JavaScript, PHP e WordPress.</dd></div>
-    </dl>
+    <dl id="comp-list"></dl>
   </div>
 </section>
 
 <section id="formacao">
   <div class="wrap">
     <div class="cols">
-      <div>
-        <h3>Formação</h3>
-        <ul>
-          <li>Engenharia de Software, Estácio (concluído)</li>
-          <li>Pós-graduação em Gestão Estratégica de TI, Estácio</li>
-          <li>Tecnólogo em Análise e Desenvolvimento de Sistemas, Estácio (2018 a 2020)</li>
-          <li>Ciência da Computação, UNISUAM (incompleto)</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Certificações</h3>
-        <ul>
-          <li>FinOps Certified Practitioner</li>
-          <li>COBIT 5 Foundation</li>
-          <li>ITIL 4</li>
-          <li>AWS Cloud Practitioner Essentials</li>
-          <li>Introduction to FinOps, FinOps Foundation</li>
-          <li>Scrum e metodologias ágeis</li>
-          <li>LGPD</li>
-          <li>RWPC</li>
-        </ul>
-      </div>
+      <div><h3>Formação</h3><ul id="form-list"></ul></div>
+      <div><h3>Certificações</h3><ul id="cert-list"></ul></div>
     </div>
   </div>
 </section>
@@ -277,32 +111,20 @@ nav a.on{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
     <h2>Vamos conversar</h2>
     <p>Atuo no Rio de Janeiro e tenho interesse em posições de liderança em TI. Escreva um e-mail ou me chame no LinkedIn.</p>
     <div class="links">
-      <a class="btn primary" href="mailto:flaviohjs@gmail.com">Enviar e-mail</a>
+      <a class="btn primary" id="enviar-email" href="#contato">Enviar e-mail</a>
+      <button class="btn ghost" id="copiar-email" type="button">Copiar e-mail</button>
       <a class="btn ghost" href="https://www.linkedin.com/in/fl%C3%A1viobaptista" target="_blank" rel="noopener">Abrir LinkedIn</a>
       <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
     </div>
+    <noscript><p>Para ver o conteúdo completo, ative o JavaScript no navegador ou acesse o LinkedIn pelo botão acima.</p></noscript>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Flávio Baptista. Faixa preta 1º Dan em Tae Kwon Do.</div>
+  <div class="wrap">© <span id="ano">2026</span> Flávio Baptista. Faixa preta 1º Dan em Tae Kwon Do.</div>
 </footer>
 
-<script>
-(function(){
-  var r=document.documentElement,b=document.querySelector('.theme');
-  function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
-  function label(){b.textContent=cur()==='dark'?'Tema claro':'Tema escuro'}
-  try{var s=localStorage.getItem('tema');if(s)r.dataset.theme=s}catch(e){}
-  label();
-  b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('tema',n)}catch(e){}label()});
-  var links=[].slice.call(document.querySelectorAll('nav a[href^="#"]'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
-    links.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)});
-  }
-})();
-</script>
+<div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
