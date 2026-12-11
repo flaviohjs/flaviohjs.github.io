@@ -69,8 +69,8 @@ export const competencias = [
 ];
 
 export const formacao = [
-  "Engenharia de Software, Estácio (concluído)",
-  "Pós-graduação em Gestão Estratégica de TI, Estácio",
+  "Engenharia de Software, Estácio (concluída em 2025)",
+  "Pós-graduação em Gestão Estratégica de TI, Estácio (2023)",
   "Tecnólogo em Análise e Desenvolvimento de Sistemas, Estácio (2018 a 2020)",
   "Ciência da Computação, UNISUAM (incompleto)",
 ];
