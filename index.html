@@ -5,23 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flávio Baptista – Gestão de TI, infraestrutura e projetos</title>
 <meta name="description" content="Portfólio de Flávio Baptista: 28 anos em tecnologia da informação, com foco em gestão de TI, infraestrutura, integração de sistemas e projetos.">
+<meta name="author" content="Flávio Baptista">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Flávio Baptista – Gestão de TI, infraestrutura e projetos">
 <meta property="og:description" content="28 anos em tecnologia da informação: liderança técnica, infraestrutura, integração de sistemas e projetos.">
 <meta property="og:url" content="https://flaviohjs.github.io/">
+<meta name="theme-color" content="#111111">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="main.js"></script>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#sobre">Pular para o conteúdo</a>
 
-<header class="top">
+<header class="top" id="topo">
   <div class="wrap">
-    <strong>Flávio Baptista</strong>
+    <a class="brand" href="#topo"><span class="brand-mark">FB</span> Flávio Baptista</a>
     <nav aria-label="Seções">
       <a href="#sobre">Sobre</a>
       <a href="#areas">Áreas</a>
@@ -29,37 +32,45 @@
       <a href="#projetos">Projetos</a>
       <a href="#competencias">Competências</a>
       <a href="#contato">Contato</a>
-      <button class="theme" type="button" aria-label="Alternar tema claro ou escuro">Tema escuro</button>
+      <button class="theme" type="button" aria-label="Alternar tema claro ou escuro"><span class="theme-txt">Tema escuro</span></button>
     </nav>
   </div>
 </header>
 
 <main>
-<div class="wrap">
-  <div class="hero">
+<section class="hero" id="hero">
+  <div class="wrap">
     <p class="status rise" style="--d:0">Disponível para posições de liderança em TI</p>
-    <h1 class="rise" style="--d:1">Flávio Baptista</h1>
+    <h1 class="rise" style="--d:1">Flávio<br>Baptista</h1>
     <p class="role rise" style="--d:2">Supervisor e gestor de tecnologia da informação. Engenharia de software, infraestrutura, projetos e integração de sistemas, no Rio de Janeiro.</p>
     <div class="btns rise" style="--d:3">
-      <a class="btn primary" href="#contato">Entrar em contato</a>
+      <a class="btn primary" href="#contato">Entrar em contato <span aria-hidden="true">→</span></a>
       <a class="btn ghost" href="https://www.linkedin.com/in/flaviobaptista2" target="_blank" rel="noopener">Ver LinkedIn</a>
       <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
     </div>
-    <div class="career rise" style="--d:4" role="img" aria-label="Linha do tempo: de 1997 a 2010 na Micro Ilha, e de 2010 até hoje no Clube Naval">
+
+    <div class="stats rise" style="--d:4">
+      <div class="stat"><span class="num" data-count="28" data-suffix="">0</span><span class="lbl">anos em TI</span></div>
+      <div class="stat"><span class="num" data-count="16" data-suffix="">0</span><span class="lbl">anos liderando no Clube Naval</span></div>
+      <div class="stat"><span class="num" data-count="8" data-suffix="+">0</span><span class="lbl">certificações</span></div>
+      <div class="stat"><span class="num txt">ERP·Infra·Cloud</span><span class="lbl">áreas de domínio</span></div>
+    </div>
+
+    <div class="career rise" style="--d:5" role="img" aria-label="Linha do tempo: de 1997 a 2010 na Micro Ilha, e de 2010 até hoje no Clube Naval">
       <div class="track">
-        <div class="seg s1">Micro Ilha</div>
-        <div class="seg s2">Clube Naval</div>
+        <div class="seg s1"><span>Micro Ilha</span></div>
+        <div class="seg s2"><span>Clube Naval</span></div>
       </div>
-      <div class="ticks"><span>1997</span><span>2010</span><span>2026</span></div>
+      <div class="ticks"><span>1997</span><span>2010</span><span>hoje</span></div>
     </div>
   </div>
-</div>
+</section>
 
 <section id="sobre">
   <div class="wrap grid">
-    <h2>Sobre</h2>
-    <div class="about">
-      <p>Trabalho com tecnologia da informação há 28 anos. Comecei no suporte e na manutenção de infraestrutura e hoje lidero equipes técnicas, acompanho fornecedores e conduzo projetos de modernização e integração de sistemas.</p>
+    <div class="lead"><span class="idx">01</span><h2>Sobre</h2></div>
+    <div class="about reveal">
+      <p class="big">Trabalho com tecnologia da informação há 28 anos. Comecei no suporte e na manutenção de infraestrutura e hoje lidero equipes técnicas, acompanho fornecedores e conduzo projetos de modernização e integração de sistemas.</p>
       <p>Sou graduado em Engenharia de Software e pós-graduado em Gestão Estratégica de TI. Meu foco é manter a operação funcionando, usar bem os recursos e alinhar a tecnologia ao que o negócio precisa.</p>
       <p>Busco posições de liderança como Supervisor, Coordenador ou Gestor de TI.</p>
     </div>
@@ -68,21 +79,21 @@
 
 <section id="areas">
   <div class="wrap grid">
-    <h2>Áreas de atuação</h2>
+    <div class="lead"><span class="idx">02</span><h2>Áreas de atuação</h2></div>
     <ul class="areas" id="areas-list"></ul>
   </div>
 </section>
 
 <section id="experiencia">
   <div class="wrap grid">
-    <h2>Experiência</h2>
+    <div class="lead"><span class="idx">03</span><h2>Experiência</h2></div>
     <div id="exp-list"></div>
   </div>
 </section>
 
 <section id="projetos">
   <div class="wrap grid">
-    <h2>Projetos</h2>
+    <div class="lead"><span class="idx">04</span><h2>Projetos</h2></div>
     <div>
       <div class="filters" id="filtros" role="group" aria-label="Filtrar projetos por tema"></div>
       <ul class="projects" id="proj-list"></ul>
@@ -92,26 +103,28 @@
 
 <section id="competencias">
   <div class="wrap grid">
-    <h2>Competências</h2>
+    <div class="lead"><span class="idx">05</span><h2>Competências</h2></div>
     <dl id="comp-list"></dl>
   </div>
 </section>
 
 <section id="formacao">
-  <div class="wrap">
+  <div class="wrap grid">
+    <div class="lead"><span class="idx">06</span><h2>Formação</h2></div>
     <div class="cols">
-      <div><h3>Formação</h3><ul id="form-list"></ul></div>
-      <div><h3>Certificações</h3><ul id="cert-list"></ul></div>
+      <div class="reveal"><h3>Formação acadêmica</h3><ul id="form-list"></ul></div>
+      <div class="reveal"><h3>Certificações</h3><ul id="cert-list"></ul></div>
     </div>
   </div>
 </section>
 
 <section id="contato" class="contact">
   <div class="wrap">
-    <h2>Vamos conversar</h2>
-    <p>Atuo no Rio de Janeiro e tenho interesse em posições de liderança em TI. Escreva um e-mail ou me chame no LinkedIn.</p>
+    <p class="status">Vamos conversar</p>
+    <h2>Pronto para o próximo desafio em liderança de TI.</h2>
+    <p class="role">Atuo no Rio de Janeiro e tenho interesse em posições de liderança em TI. Escreva um e-mail ou me chame no LinkedIn.</p>
     <div class="links">
-      <a class="btn primary" id="enviar-email" href="#contato">Enviar e-mail</a>
+      <a class="btn primary" id="enviar-email" href="#contato">Enviar e-mail <span aria-hidden="true">→</span></a>
       <button class="btn ghost" id="copiar-email" type="button">Copiar e-mail</button>
       <a class="btn ghost" href="https://www.linkedin.com/in/flaviobaptista2" target="_blank" rel="noopener">Abrir LinkedIn</a>
       <a class="btn ghost" href="Curriculo_Flavio_Baptista_2026.pdf" download>Baixar currículo</a>
@@ -122,7 +135,10 @@
 </main>
 
 <footer>
-  <div class="wrap">© <span id="ano">2026</span> Flávio Baptista. Faixa preta 1º Dan em Tae Kwon Do.</div>
+  <div class="wrap">
+    <span>© <span id="ano">2026</span> Flávio Baptista</span>
+    <span class="foot-note">Faixa preta 1º Dan em Tae Kwon Do · Rio de Janeiro</span>
+  </div>
 </footer>
 
 <div class="toast" role="status" aria-live="polite"></div>
