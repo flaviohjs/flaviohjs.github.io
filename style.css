@@ -63,7 +63,7 @@ nav a.on::after{transform:scaleX(1)}
 .status{display:inline-flex;align-items:center;gap:.6rem;margin:0 0 1.5rem;padding:.4rem 1rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;color:var(--muted);background:color-mix(in srgb,var(--bg) 70%,transparent)}
 .status::before{content:"";width:.55rem;height:.55rem;border-radius:50%;background:#16a34a;box-shadow:0 0 0 0 rgba(22,163,74,.5);animation:pulse 2.4s var(--ease) infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(22,163,74,.45)}70%{box-shadow:0 0 0 .5rem rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-.hero h1{font-weight:800;font-size:clamp(3.2rem,13vw,9rem);line-height:.92;letter-spacing:-.045em;margin:0 0 1.5rem}
+.hero h1{font-weight:800;font-size:clamp(2.6rem,8.5vw,5.5rem);line-height:.92;letter-spacing:-.045em;margin:0 0 1.5rem}
 .hero .role{font-size:clamp(1.1rem,2.3vw,1.4rem);color:var(--muted);max-width:42rem;margin:0 0 2.2rem;font-weight:400}
 .btns{display:flex;gap:.7rem;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.4rem;border-radius:999px;font:600 1rem var(--sans);text-decoration:none;cursor:pointer;border:1.5px solid var(--accent);background:none;color:var(--accent);transition:transform .2s var(--ease),box-shadow .25s var(--ease),background .2s,color .2s}
